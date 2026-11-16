@@ -1,0 +1,27 @@
+{
+  "neoforge:conditions": [
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "regions_unexplored"
+    },
+    {
+      "type": "neoforge:mod_loaded",
+      "modid": "farmersdelight"
+    }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    {
+      "item": "regions_unexplored:baobab_sign"
+    }
+  ],
+  "tool": "#c:tools/knives",
+  "result": [
+    {
+      "item": {
+        "count": 1,
+        "id": "regions_unexplored:baobab_planks"
+      }
+    }
+  ]
+}

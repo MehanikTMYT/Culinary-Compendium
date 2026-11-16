@@ -1,0 +1,24 @@
+modLoader="javafml"
+loaderVersion="[4,)"
+license="MIT"
+
+[[mods]]
+modId="culinary_compendium"
+version="0.1.0+26.1.2"
+displayName="Culinary Compendium"
+authors="fleet-port"
+description='''Unified compatibility layer (Farmer's Delight x Regions Unexplored x Modern Industrialization x MineColonies) for Minecraft 26.1.2, EMI-first.'''
+
+[[dependencies.culinary_compendium]]
+modId="neoforge"
+type="required"
+versionRange="[26.1.2,26.2)"
+ordering="NONE"
+side="BOTH"
+
+[[dependencies.culinary_compendium]]
+modId="minecraft"
+type="required"
+versionRange="[26.1.2,26.2)"
+ordering="NONE"
+side="BOTH"

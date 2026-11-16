@@ -1,0 +1,42 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.143'
+    id 'idea'
+}
+
+version = "${mod_version}+${minecraft_version}"
+group = mod_group_id
+base { archivesName = mod_id }
+
+repositories {
+    mavenLocal()
+    mavenCentral()
+    maven { name = "Latvian"; url = uri('https://maven.latvian.dev/releases'); content { includeGroup 'dev.latvian.mods' } }
+}
+
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(25)
+    withSourcesJar()
+}
+
+neoForge {
+    version = project.neo_version
+    // port-26.1.2: без этой секции moddev2 не подключает мод в run (ловушка26)
+    mods {
+        culinary_compendium { sourceSet sourceSets.main }
+    }
+    runs {
+        client { client() }
+        server { server(); programArgument '--nogui' }
+    }
+}
+
+dependencies {
+    implementation "net.neoforged:neoforge:${neo_version}"
+    // port-26.1.2: EMI из mavenLocal (политика EMI-only)
+    compileOnly "dev.emi:emi-neoforge:1.1.24-cdf2a46f+26.1.2:api"
+    runtimeOnly "dev.emi:emi-neoforge:1.1.24-cdf2a46f+26.1.2"
+    // совместимости подключаются по мере реализации: farmersdelight/regionsunexplored/minecolonies — compileOnly
+}
+
+tasks.withType(JavaCompile).configureEach { options.encoding = 'UTF-8' }

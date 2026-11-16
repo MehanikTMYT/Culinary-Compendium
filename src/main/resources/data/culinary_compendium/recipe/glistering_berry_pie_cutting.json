@@ -1,0 +1,14 @@
+{
+  "neoforge:conditions": [
+    { "type": "neoforge:mod_loaded", "modid": "regions_unexplored" },
+    { "type": "neoforge:mod_loaded", "modid": "farmersdelight" }
+  ],
+  "type": "farmersdelight:cutting",
+  "ingredients": [
+    "regions_unexplored:glistering_berry_pie"
+  ],
+  "tool": "#c:tools/knives",
+  "result": [
+    { "item": "farmersdelight:pie_slice", "count": 4 }
+  ]
+}

@@ -15,7 +15,7 @@
       "item": "regions_unexplored:magnolia_door"
     }
   ],
-  "tool": "#c:tools/knives",
+  "tool": "#minecraft:axes",
   "result": [
     {
       "item": {

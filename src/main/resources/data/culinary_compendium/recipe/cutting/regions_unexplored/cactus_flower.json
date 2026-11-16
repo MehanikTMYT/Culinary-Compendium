@@ -12,10 +12,10 @@
   "type": "farmersdelight:cutting",
   "ingredients": [
     {
-      "item": "regions_unexplored:cactus_flower"
+      "item": "regions_unexplored:saguaro_cactus_flower"
     }
   ],
-  "tool": "#c:tools/knives",
+  "tool": "#c:tools/knife",
   "result": [
     {
       "item": {
